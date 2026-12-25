@@ -51,7 +51,7 @@ Break all **3 crystals** → the barrier dissolves → the path forward opens. T
 > [!tip] Optional softeners (DM's call)
 > The full reset-to-3 is punishing for a no-death room. If your table sours on it, consider:
 > - **Per-crystal reset:** a wrong bell only resets the *current* crystal, keeping already-broken ones broken.
-> - **Timer lapse ≠ wrong sequence:** if the clock simply runs out (no wrong bell rung), let the bells deactivate and retry *without* resetting broken crystals.
+
 
 ---
 ## Crystal Sequences
