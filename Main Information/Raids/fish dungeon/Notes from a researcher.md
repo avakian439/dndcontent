@@ -13,5 +13,7 @@ The ones that represent locations are the easiest to discern. **Hydrothermal ven
 **The kneeling figures.** Two forms bent low on either side of a third. I have seen the spawn take this very posture, and I can only call it worship.
 **The hollow-bellied fish.** A predator with nothing inside it. Hunger seems the obvious reading.
 **The hook with the black dot inside.** Very confused about this one. It reads as a fishing hook, but they do not practice fishing. Maybe something more metaphorical? Like taking or stealing?
+**The head above a tapering body.** No face, no limbs, nothing to tell one from another. Is it a person? One thing I noted about it is that it’s often adjacent to the maw so maybe it means food. So us?
+Then there was **the same shape, overturned.** At first I thought it was a problem of perspective or a typo on their part, but I don’t think they’re capable of something like that. So is it the opposite of the other one? Or an upside down person?
 
 The remaining marks defeat me. I will not guess at them until I have observed more.
