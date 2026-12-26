@@ -3,7 +3,7 @@
 # Encounter 1 
 
 > [!abstract] Summary
-> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **elegy** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Four Truthsayers and two Liebearers spawn at random Incursion Points on the map.
+> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **elegy** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Two Liebearers spawn at random Incursion Points on the map.
 >
 > This is where the party first meets the hive's written language ([[The Abyssal Script]]) — the same decode skill the [[Bishop Quintus|boss room]] later tests.
 
@@ -37,7 +37,7 @@ Break all **3 crystals** → the barrier dissolves → the path forward opens. T
 
 > [!note] The bells
 > - Each bell can be **activated at range** by attacking it (**action or bonus action**), or **for free** if a character is **adjacent**.
-> - Activating a bell raises its **sanctuary** and starts a **3-round timer** (the sanctuary's duration). Characters under the effect of the **sanctuary** lose 3 stacks of [[Nervous Impairment]] at the end of every turn.
+> - Activating a bell raises its **sanctuary** and starts a **3-round timer** (the sanctuary's duration). Characters under the effect of the **sanctuary** lose 2 stacks of [[Nervous Impairment]] at the end of every turn as well as when the bell is activated if they are within range.
 > - When the timer lapses, **the bell deactivates** and the attempt ends.
 
 ---
@@ -49,8 +49,7 @@ Break all **3 crystals** → the barrier dissolves → the path forward opens. T
 > - **No wipe** — there are no party wipe scenarios baked into the stage mechanic
 
 > [!tip] Optional softeners (DM's call)
-> The full reset-to-3 is punishing for a no-death room. If your table sours on it, consider:
-> - **Per-crystal reset:** a wrong bell only resets the *current* crystal, keeping already-broken ones broken.
+> The full reset-to-3 is punishing for a no-death room. If your table sours on it, consider **per-crystal reset:** a wrong bell only resets the *current* crystal, keeping already-broken ones broken.
 
 
 ---
@@ -117,3 +116,9 @@ When all eyes are stunned they clear their stun and remain open to attack the pa
 Damage phase begins, all eyes share the same health pool so AoE attacks can do huge damage
 
 # Encounter 3
+
+Bishop Quintus as boss, begins as invulnerable to damage
+One bell in the middle of the arena in front of Quintus
+Four side chambers
+Each side chambers contains 1 Lifeweaver + chaff
+Three Lifeweavers are Liebearers and one is a Truthsayer
