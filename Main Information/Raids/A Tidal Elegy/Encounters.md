@@ -3,7 +3,7 @@
 # Encounter 1 
 
 > [!abstract] Summary
-> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **script** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Two Liebearers spawn at random Incursion Points on the map.
+> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **script** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Two Liebearers spawn at random Incursion Points on the map (see [[Special enemies]]).
 >
 > This is where the party first meets the Abyssal written [[Glyphs.canvas]].
 
@@ -45,7 +45,7 @@ Break all **3 crystals** → the barrier dissolves → the path forward opens. T
 ## Failure & Reset
 
 > [!danger] Mechanic Failure
-> - Ring a **wrong bell** (a distractor, or out of order) → the sequence fails and **all three crystals reset to unbroken.**
+> - Ring a **wrong bell** (a false glyph, or out of order) → the sequence fails and **all three crystals reset to unbroken.**
 > - **No wipe** — there are no party wipe scenarios baked into the stage mechanic
 
 > [!tip] Optional softeners (DM's call)
@@ -114,6 +114,14 @@ Player loses stun and the respective eye becomes stunned
 Repeat until all eyes are stunned
 When all eyes are stunned they clear their stun and remain open to attack the party normally
 Damage phase begins, all eyes share the same health pool so AoE attacks can do huge damage
+
+3 eyes, a glyph is visible in each of their pupils
+3 bells that are shielded (cant be activated) and bearing glyphs (randomized meaning not matching the order seen in the eyes, ex: eyes are 1, 2, 3; bells are 3, 1, 2)
+Each bell has a Lifeweaver maintaining the shield which must be killed in order to lower the shield
+Lifeweavers are invisible in light/dim light 
+Two thermal vents light up the arena
+Players must seal the thermal vents spewing magma to make the arena dark and cause the Lifeweavers to lose invisibility
+Players must then activate the bells in the order seen in the eyes (left to right)
 
 
 # Mini encounter
