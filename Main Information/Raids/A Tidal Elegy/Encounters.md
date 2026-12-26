@@ -3,9 +3,9 @@
 # Encounter 1 
 
 > [!abstract] Summary
-> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **elegy** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Two Liebearers spawn at random Incursion Points on the map.
+> A flooded cave gated by a pink barrier. Three crystals must be shattered to dissolve it, but each crystal is only breakable when its **script** is satisfied — to do so, players must ring the four correct [[The Bells|bells]] in the correct order. For each crystal a sequence is initiated, the DM rolls d 20 on the Sequence Bank. The corresponding glyphs spawn on four of the bells at random, plus two additional false glyphs. Two Liebearers spawn at random Incursion Points on the map.
 >
-> This is where the party first meets the hive's written language ([[The Abyssal Script]]) — the same decode skill the [[Bishop Quintus|boss room]] later tests.
+> This is where the party first meets the Abyssal written [[Glyphs.canvas]].
 
 **Related:**  · [[Nervous Impairment]] · [[Bishop Quintus]]
 
@@ -114,6 +114,11 @@ Player loses stun and the respective eye becomes stunned
 Repeat until all eyes are stunned
 When all eyes are stunned they clear their stun and remain open to attack the party normally
 Damage phase begins, all eyes share the same health pool so AoE attacks can do huge damage
+
+
+# Mini encounter
+
+
 
 # Encounter 3
 
